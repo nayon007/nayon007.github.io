@@ -61,6 +61,9 @@ p { margin: 0 0 12px; }
   border-radius: 8px; border: 1px solid var(--line); background: var(--chip);
 }
 .project p { font-size: 0.95rem; }
+.gallery img { object-fit: cover; }
+.gallery .thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.gallery a { display: block; line-height: 0; }
 .tags { color: var(--muted); font-size: 0.85rem !important; margin-bottom: 8px; }
 .pills { margin: 0; }
 .pills a { font-size: 0.82rem; padding: 1px 10px; margin-right: 4px; }
