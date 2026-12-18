@@ -61,6 +61,11 @@ p { margin: 0 0 12px; }
   border-radius: 8px; border: 1px solid var(--line); background: var(--chip);
 }
 .project p { font-size: 0.95rem; }
+.project .video { grid-column: 1 / -1; }
+.video iframe {
+  display: block; width: 100%; aspect-ratio: 16 / 9; border: 0;
+  border-radius: 8px; background: var(--chip);
+}
 .gallery img { object-fit: cover; }
 .gallery .thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
 .gallery a { display: block; line-height: 0; }
