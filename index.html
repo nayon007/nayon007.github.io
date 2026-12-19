@@ -132,6 +132,27 @@
     </div>
   </article>
 
+  <article class="split reveal">
+    <div class="split-video">
+      <span class="badge-real">Real robot</span>
+      <video src="assets/media/h12_hardware.mp4" poster="assets/media/h12_hardware_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Unitree H1-2 humanoid standing and walking forward, sideways and backward in a safety gantry"></video>
+    </div>
+    <div class="featured-body">
+      <p class="kicker">Simulation to hardware</p>
+      <h3>Safe reinforcement-learning walking for the Unitree H1-2 humanoid</h3>
+      <p>
+        A walking policy trained in Isaac Lab for a 27-DoF, 67 kg humanoid, checked in a second simulator (MuJoCo) that
+        runs the robot's own controller code with joint friction and actuator latency before it reaches hardware.
+        Includes navigation around pedestrians with the robot's head camera and lidar.
+      </p>
+      <p>
+        The video shows hardware trials in a safety gantry: standing, then walking forward, sideways and backward.
+      </p>
+      <ul class="tags"><li>PPO</li><li>Isaac Lab</li><li>MuJoCo</li><li>Sim-to-real</li><li>Real hardware</li></ul>
+      <div class="links"><a href="https://github.com/nayon007/h1-2-safe-walking-sim2real"><svg class="ic"><use href="#i-link"/></svg>Project page</a></div>
+    </div>
+  </article>
+
   <div class="grid">
     <article class="card reveal">
       <div class="card-media"><img src="assets/media/handover_b2z1.webp" alt="Unitree B2 quadruped with Z1 arm performing a handover in simulation" loading="lazy"></div>
@@ -157,20 +178,6 @@
         </p>
         <ul class="tags"><li>Real hardware</li><li>ROS 2</li><li>YOLO</li><li>Depth perception</li></ul>
         <div class="links"><a href="https://github.com/nayon007/Locomotion-in-Human-Space"><svg class="ic"><use href="#i-github"/></svg>Code</a></div>
-      </div>
-    </article>
-
-    <article class="card reveal">
-      <div class="card-media"><img src="assets/media/h12_walk.webp" alt="Unitree H1-2 humanoid walking in MuJoCo with the robot controller code" loading="lazy"></div>
-      <div class="card-body">
-        <h3>Safe reinforcement-learning walking for the Unitree H1-2 humanoid</h3>
-        <p>
-          A walking policy trained in Isaac Lab for a 27-DoF, 67 kg humanoid, checked in a second simulator (MuJoCo) that
-          runs the robot's own controller code with joint friction and actuator latency before it reaches hardware.
-          Includes navigation around pedestrians with the robot's head camera and lidar.
-        </p>
-        <ul class="tags"><li>PPO</li><li>Isaac Lab</li><li>MuJoCo</li><li>Sim-to-real</li></ul>
-        <div class="links"><a href="https://github.com/nayon007/h1-2-safe-walking-sim2real"><svg class="ic"><use href="#i-link"/></svg>Project page</a></div>
       </div>
     </article>
 
