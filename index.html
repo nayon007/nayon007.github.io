@@ -4,218 +4,358 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md. Hafizur Rahman · Robotics</title>
-<meta name="description" content="Md. Hafizur Rahman: robotics researcher working on whole-body loco-manipulation, compliant control, human–robot handover and robot learning. Applying for Ph.D. positions starting Fall 2027.">
+<meta name="description" content="Md. Hafizur Rahman: robotics researcher working on whole-body loco-manipulation, compliant control, human–robot handover and robot learning. Looking for Ph.D. positions starting Fall 2027.">
+<meta property="og:title" content="Md. Hafizur Rahman · Robotics">
+<meta property="og:description" content="Whole-body loco-manipulation, compliant control, human–robot handover and robot learning. Looking for Ph.D. positions starting Fall 2027.">
+<meta property="og:image" content="https://nayon007.github.io/assets/media/og.jpg">
+<meta property="og:url" content="https://nayon007.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EHR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var t = localStorage.getItem("theme");
+    if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
 </head>
 <body>
-<main>
 
-<header class="intro">
-  <h1>Md. Hafizur Rahman</h1>
-  <p class="role">M.Sc. in Systems &amp; Control Engineering, King Fahd University of Petroleum &amp; Minerals (KFUPM), 2026</p>
-  <p>
-    I work on legged robots that use their whole body to move, manipulate objects, and interact physically with people.
-    My research covers compliant whole-body control, force-aware human–robot object handover, and reinforcement learning
-    for locomotion, with work on Unitree humanoid and quadruped robots.
-  </p>
-  <p>
-    I completed my M.Sc. in Systems &amp; Control Engineering at
-    <a href="https://www.kfupm.edu.sa/">King Fahd University of Petroleum &amp; Minerals</a> (KFUPM) in 2026, advised by
-    Dr. Muhammad Faizan Mysorewala, and my B.Sc. in Mechatronics Engineering at RUET, Bangladesh.
-  </p>
-  <p class="callout">I am looking for Ph.D. positions starting in Fall 2027 in robot manipulation, legged robots and robot learning.</p>
-  <nav class="links">
-    <a href="mailto:hafiznayon337@gmail.com">Email</a>
-    <a href="assets/pdf/Md_Hafizur_Rahman_CV.pdf">CV</a>
-    <a href="https://github.com/nayon007">GitHub</a>
-    <a href="https://bd.linkedin.com/in/md-hafizur-rahman-782523148">LinkedIn</a>
-    <!-- Add when ready:
-    <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
-    -->
-  </nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></symbol>
+</svg>
+
+<nav class="topbar" aria-label="Main">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top"><span class="mono">HR</span><span class="brand-name">Md. Hafizur Rahman</span></a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a class="nav-cv" href="assets/pdf/Md_Hafizur_Rahman_CV.pdf">CV</a>
+      <button class="theme-toggle" type="button" aria-label="Switch light or dark theme">
+        <svg class="ic ic-sun"><use href="#i-sun"/></svg><svg class="ic ic-moon"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Robotics · Control · Robot learning</p>
+      <h1>Md. Hafizur <span class="grad">Rahman</span></h1>
+      <p class="role">M.Sc. in Systems &amp; Control Engineering, King Fahd University of Petroleum &amp; Minerals (KFUPM), 2026</p>
+      <p class="lead">
+        I work on legged robots that use their whole body to move, manipulate objects, and interact physically with people.
+        My research covers compliant whole-body control, force-aware human–robot object handover, and reinforcement learning
+        for locomotion, with work on Unitree humanoid and quadruped robots.
+      </p>
+      <p class="lead small">
+        I completed my M.Sc. at <a href="https://www.kfupm.edu.sa/">KFUPM</a> in 2026, advised by
+        Dr. Muhammad Faizan Mysorewala, and my B.Sc. in Mechatronics Engineering at RUET, Bangladesh.
+      </p>
+      <p class="status"><span class="dot" aria-hidden="true"></span>I am looking for Ph.D. positions starting in Fall 2027 in robot manipulation, legged robots and robot learning.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:hafiznayon337@gmail.com"><svg class="ic"><use href="#i-mail"/></svg>Email me</a>
+        <a class="btn" href="assets/pdf/Md_Hafizur_Rahman_CV.pdf"><svg class="ic"><use href="#i-file"/></svg>CV</a>
+        <a class="btn btn-icon" href="https://github.com/nayon007" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+        <a class="btn btn-icon" href="https://bd.linkedin.com/in/md-hafizur-rahman-782523148" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+        <!-- Add when ready:
+        <a class="btn" href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
+        -->
+      </div>
+    </div>
+    <figure class="hero-media">
+      <img src="assets/media/handover_aliengo.webp" alt="Quadruped with an arm picks up a bottle, walks to a person and hands it over in simulation">
+      <figcaption>Force-gated handover: the robot lets go only when the person takes the weight</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <ul class="stats reveal">
+      <li><strong>6</strong><span>publications</span></li>
+      <li><strong>4</strong><span>as first author</span></li>
+      <li><strong>Best Paper</strong><span>ISA Saudi Automation 2025</span></li>
+      <li><strong>Go2 · B2 · H1&#8209;2 · FR3</strong><span>robots I have worked with</span></li>
+    </ul>
+  </div>
 </header>
 
-<section>
-  <h2>Research interests</h2>
-  <p>Whole-body loco-manipulation · compliant and contact-rich control · human–robot interaction ·
-     robot learning and sim-to-real transfer · vision-based grasping</p>
+<main>
+
+<section class="wrap section reveal" id="research">
+  <h2 class="section-title"><span>01</span>Research interests</h2>
+  <ul class="chips">
+    <li>Whole-body loco-manipulation</li>
+    <li>Compliant and contact-rich control</li>
+    <li>Human–robot interaction</li>
+    <li>Robot learning and sim-to-real transfer</li>
+    <li>Vision-based grasping</li>
+  </ul>
 </section>
 
-<section>
-  <h2>Projects</h2>
+<section class="wrap section" id="projects">
+  <h2 class="section-title reveal"><span>02</span>Projects</h2>
 
-  <article class="project">
-    <img src="assets/media/handover_aliengo.webp" alt="Quadruped with arm picks up a bottle, walks to a person and hands it over" loading="lazy">
-    <div>
+  <article class="featured reveal">
+    <div class="featured-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/DmYMylEwljw" title="Quadruped Robot Hands Over an Object Only When the Receiver Takes It | Force-Gated Release" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="featured-body">
+      <p class="kicker">M.Sc. thesis · paper under review</p>
       <h3>Force-gated object handover with a quadruped manipulator</h3>
       <p>
         A whole-body controller for a quadruped carrying a robotic arm that picks up an object, walks to a person and
         lets go only when its wrist force shows the person has taken the weight. It combines model predictive control,
-        whole-body control and bounded admittance on the arm. M.Sc. thesis; paper under review.
+        whole-body control and bounded admittance on the arm.
       </p>
-      <p class="tags">MPC · whole-body control · admittance · ROS · Gazebo</p>
-      <p class="pills"><a href="https://github.com/nayon007/quadruped-force-gated-handover">Project page</a> <a href="https://youtu.be/DmYMylEwljw">Video</a></p>
-    </div>
-    <div class="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/DmYMylEwljw" title="Quadruped Robot Hands Over an Object Only When the Receiver Takes It | Force-Gated Release" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
-  </article>
-
-  <article class="project">
-    <img src="assets/media/handover_b2z1.webp" alt="Unitree B2 quadruped with Z1 arm performing a handover in simulation" loading="lazy">
-    <div>
-      <h3>Moving the handover controller to a Unitree B2 + Z1</h3>
-      <p>
-        The same controller moved to the Unitree B2 quadruped and Z1 arm in our lab, as the step before real-hardware
-        tests with people. The full task runs in simulation: stand, pick, search, walk, hold out, release and retreat.
-      </p>
-      <p class="tags">Unitree B2 · Unitree Z1 · sim-to-real</p>
-      <p class="pills"><a href="https://github.com/nayon007/quadruped-force-gated-handover/tree/b2-z1">Project page</a></p>
-    </div>
-  </article>
-
-  <article class="project">
-    <img src="assets/media/go2_real.webp" alt="Real Unitree Go2 quadruped with a D1 arm following a bottle" loading="lazy">
-    <div>
-      <h3>Real-robot bottle following and handover on a Go2 with a D1 arm</h3>
-      <p>
-        An end-to-end ROS 2 pipeline on a real Unitree Go2 quadruped carrying a 6-DoF D1 arm: YOLO and ArUco bottle
-        detection with depth-based 3D pose, base motion to a safe standoff from the person, and an impedance-like arm
-        servo that reaches and grasps.
-      </p>
-      <p class="tags">Real hardware · ROS 2 · YOLO · depth perception</p>
-      <p class="pills"><a href="https://github.com/nayon007/Locomotion-in-Human-Space">Code</a></p>
-    </div>
-  </article>
-
-  <article class="project">
-    <img src="assets/media/h12_walk.webp" alt="Unitree H1-2 humanoid walking in MuJoCo with the robot controller code" loading="lazy">
-    <div>
-      <h3>Safe reinforcement-learning walking for the Unitree H1-2 humanoid</h3>
-      <p>
-        A walking policy trained in Isaac Lab for a 27-DoF, 67 kg humanoid, checked in a second simulator (MuJoCo) that
-        runs the robot's own controller code with joint friction and actuator latency before it reaches hardware.
-        Includes navigation around pedestrians with the robot's head camera and lidar.
-      </p>
-      <p class="tags">PPO · Isaac Lab · MuJoCo · sim-to-real</p>
-      <p class="pills"><a href="https://github.com/nayon007/h1-2-safe-walking-sim2real">Project page</a></p>
-    </div>
-  </article>
-
-  <article class="project">
-    <img src="assets/media/fr3_drawer.webp" alt="Franka arm opening a drawer whose axis is unknown" loading="lazy">
-    <div>
-      <h3>Shared-control teleoperation of unknown mechanisms</h3>
-      <p>
-        A Franka Research 3 arm opens drawers and doors whose axis is unknown. The robot estimates the allowed direction
-        online and guides the operator's commands along it, with haptic feedback through a DualSense controller.
-      </p>
-      <p class="tags">Franka FR3 · ROS 2 · virtual fixtures · haptics</p>
-      <p class="pills"><a href="https://github.com/nayon007/Shared-Control-Teleoperation">Code</a></p>
-    </div>
-  </article>
-
-  <article class="project">
-    <div class="gallery">
-      <a href="assets/media/fsae_car.jpg"><img src="assets/media/fsae_car.jpg" alt="Holding the Bangladesh flag beside the team's electric race car E16 at Formula SAE Japan 2019" loading="lazy"></a>
-      <div class="thumbs">
-        <a href="assets/media/fsae_team.jpg"><img src="assets/media/fsae_team.jpg" alt="Team Crack Platoon with the car at Formula SAE Japan 2019" loading="lazy"></a>
-        <a href="assets/media/fsae_sponsors.jpg"><img src="assets/media/fsae_sponsors.jpg" alt="Team Crack Platoon with sponsors' logos at Formula SAE Japan 2019" loading="lazy"></a>
+      <ul class="tags"><li>MPC</li><li>Whole-body control</li><li>Admittance</li><li>ROS</li><li>Gazebo</li></ul>
+      <div class="links">
+        <a href="https://github.com/nayon007/quadruped-force-gated-handover"><svg class="ic"><use href="#i-link"/></svg>Project page</a>
+        <a href="https://youtu.be/DmYMylEwljw"><svg class="ic"><use href="#i-play"/></svg>Video</a>
       </div>
     </div>
-    <div>
+  </article>
+
+  <div class="grid">
+    <article class="card reveal">
+      <div class="card-media"><img src="assets/media/handover_b2z1.webp" alt="Unitree B2 quadruped with Z1 arm performing a handover in simulation" loading="lazy"></div>
+      <div class="card-body">
+        <h3>Moving the handover controller to a Unitree B2 + Z1</h3>
+        <p>
+          The same controller moved to the Unitree B2 quadruped and Z1 arm in our lab, as the step before real-hardware
+          tests with people. The full task runs in simulation: stand, pick, search, walk, hold out, release and retreat.
+        </p>
+        <ul class="tags"><li>Unitree B2</li><li>Unitree Z1</li><li>Sim-to-real</li></ul>
+        <div class="links"><a href="https://github.com/nayon007/quadruped-force-gated-handover/tree/b2-z1"><svg class="ic"><use href="#i-link"/></svg>Project page</a></div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="card-media"><span class="badge-real">Real robot</span><img src="assets/media/go2_real.webp" alt="Real Unitree Go2 quadruped with a D1 arm following a bottle" loading="lazy"></div>
+      <div class="card-body">
+        <h3>Real-robot bottle following and handover on a Go2 with a D1 arm</h3>
+        <p>
+          An end-to-end ROS 2 pipeline on a real Unitree Go2 quadruped carrying a 6-DoF D1 arm: YOLO and ArUco bottle
+          detection with depth-based 3D pose, base motion to a safe standoff from the person, and an impedance-like arm
+          servo that reaches and grasps.
+        </p>
+        <ul class="tags"><li>Real hardware</li><li>ROS 2</li><li>YOLO</li><li>Depth perception</li></ul>
+        <div class="links"><a href="https://github.com/nayon007/Locomotion-in-Human-Space"><svg class="ic"><use href="#i-github"/></svg>Code</a></div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="card-media"><img src="assets/media/h12_walk.webp" alt="Unitree H1-2 humanoid walking in MuJoCo with the robot controller code" loading="lazy"></div>
+      <div class="card-body">
+        <h3>Safe reinforcement-learning walking for the Unitree H1-2 humanoid</h3>
+        <p>
+          A walking policy trained in Isaac Lab for a 27-DoF, 67 kg humanoid, checked in a second simulator (MuJoCo) that
+          runs the robot's own controller code with joint friction and actuator latency before it reaches hardware.
+          Includes navigation around pedestrians with the robot's head camera and lidar.
+        </p>
+        <ul class="tags"><li>PPO</li><li>Isaac Lab</li><li>MuJoCo</li><li>Sim-to-real</li></ul>
+        <div class="links"><a href="https://github.com/nayon007/h1-2-safe-walking-sim2real"><svg class="ic"><use href="#i-link"/></svg>Project page</a></div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="card-media"><img src="assets/media/fr3_drawer.webp" alt="Franka arm opening a drawer whose axis is unknown" loading="lazy"></div>
+      <div class="card-body">
+        <h3>Shared-control teleoperation of unknown mechanisms</h3>
+        <p>
+          A Franka Research 3 arm opens drawers and doors whose axis is unknown. The robot estimates the allowed direction
+          online and guides the operator's commands along it, with haptic feedback through a DualSense controller.
+        </p>
+        <ul class="tags"><li>Franka FR3</li><li>ROS 2</li><li>Virtual fixtures</li><li>Haptics</li></ul>
+        <div class="links"><a href="https://github.com/nayon007/Shared-Control-Teleoperation"><svg class="ic"><use href="#i-github"/></svg>Code</a></div>
+      </div>
+    </article>
+  </div>
+
+  <article class="fsae reveal">
+    <div class="fsae-photos">
+      <a class="main" href="assets/media/fsae_car.jpg"><img src="assets/media/fsae_car.jpg" alt="Holding the Bangladesh flag beside the team's electric race car E16 at Formula SAE Japan 2019" loading="lazy"></a>
+      <a href="assets/media/fsae_team.jpg"><img src="assets/media/fsae_team.jpg" alt="Team Crack Platoon with the car at Formula SAE Japan 2019" loading="lazy"></a>
+      <a href="assets/media/fsae_sponsors.jpg"><img src="assets/media/fsae_sponsors.jpg" alt="Team Crack Platoon with sponsors' logos at Formula SAE Japan 2019" loading="lazy"></a>
+    </div>
+    <div class="card-body">
+      <p class="kicker">Formula SAE Japan 2019</p>
       <h3>Formula Student electric race car, Team Crack Platoon</h3>
       <p>
         As an electrical-team member of Bangladesh's first Formula SAE team at RUET, I worked on battery-pack design,
         inverter integration, and powertrain and transmission interfacing for the team's electric race car, E16. We took the
         car to the 17th Formula SAE Japan in 2019.
       </p>
-      <p class="tags">Battery pack · inverter · EV powertrain · FSAE Japan 2019</p>
+      <ul class="tags"><li>Battery pack</li><li>Inverter</li><li>EV powertrain</li></ul>
     </div>
   </article>
 
-  <h3 class="sub">More</h3>
-  <ul class="more">
-    <li><a href="https://github.com/nayon007/Loco-Manipulation-with-RL-for-Go2-D1-Robot">Whole-body RL for loco-manipulation on Go2-D1</a>: reproduction and extension of Deep Whole-Body Control in Isaac Gym.</li>
-    <li><a href="https://github.com/nayon007/Isaac-sim-go2-with-arm">Go2 with arm in Isaac Sim</a>: whole-body PD control and gaits over ROS 2.</li>
-    <li><a href="https://github.com/nayon007/System-Identification-on-Industrial-Manipulators">System identification of industrial manipulators</a>: long-horizon models from measured-input rollouts.</li>
-  </ul>
+  <div class="more reveal">
+    <h3>More on GitHub</h3>
+    <ul>
+      <li><a href="https://github.com/nayon007/Loco-Manipulation-with-RL-for-Go2-D1-Robot">Whole-body RL for loco-manipulation on Go2-D1</a><span>Reproduction and extension of Deep Whole-Body Control in Isaac Gym.</span></li>
+      <li><a href="https://github.com/nayon007/Isaac-sim-go2-with-arm">Go2 with arm in Isaac Sim</a><span>Whole-body PD control and gaits over ROS 2.</span></li>
+      <li><a href="https://github.com/nayon007/System-Identification-on-Industrial-Manipulators">System identification of industrial manipulators</a><span>Long-horizon models from measured-input rollouts.</span></li>
+    </ul>
+  </div>
 </section>
 
-<section>
-  <h2>Publications</h2>
+<section class="wrap section" id="publications">
+  <h2 class="section-title reveal"><span>03</span>Publications</h2>
   <ol class="pubs">
-    <li>
-      <span class="title">Bounded-Admittance Whole-Body Control with Force-Gated Object Handover for Quadruped Loco-Manipulation</span><br>
-      <b>Md Hafizur Rahman</b>, Muhammad Faizan Mysorewala, Ramy Rashad, Sami El-Ferik<br>
-      <i>Under review, Robotics and Autonomous Systems.</i>
-      <span class="pills"><a href="https://github.com/nayon007/quadruped-force-gated-handover">Project</a> <a href="https://youtu.be/DmYMylEwljw">Video</a></span>
+    <li class="reveal">
+      <div class="pub-year">2026</div>
+      <div>
+        <span class="badge badge-review">Under review</span>
+        <p class="pub-title">Bounded-Admittance Whole-Body Control with Force-Gated Object Handover for Quadruped Loco-Manipulation</p>
+        <p class="pub-authors"><b>Md Hafizur Rahman</b>, Muhammad Faizan Mysorewala, Ramy Rashad, Sami El-Ferik</p>
+        <p class="pub-venue">Robotics and Autonomous Systems</p>
+        <div class="links"><a href="https://github.com/nayon007/quadruped-force-gated-handover"><svg class="ic"><use href="#i-link"/></svg>Project</a><a href="https://youtu.be/DmYMylEwljw"><svg class="ic"><use href="#i-play"/></svg>Video</a></div>
+      </div>
     </li>
-    <li>
-      <span class="title">Loco-Manipulation With Quadruped Robots: Modeling, Task Taxonomy, and Control Methods – A Critical Review</span><br>
-      <b>Md Hafizur Rahman</b>, Muhammad Faizan Mysorewala, Muhammad Majid Gulzar, Sami El-Ferik, Tansu Sila Haque<br>
-      <i>IEEE Access</i>, vol. 14, pp. 39766–39806, 2026.
-      <span class="pills"><a href="https://doi.org/10.1109/ACCESS.2026.3672605">Paper</a></span>
+    <li class="reveal">
+      <div class="pub-year">2026</div>
+      <div>
+        <span class="badge badge-journal">Journal</span>
+        <p class="pub-title">Loco-Manipulation With Quadruped Robots: Modeling, Task Taxonomy, and Control Methods – A Critical Review</p>
+        <p class="pub-authors"><b>Md Hafizur Rahman</b>, Muhammad Faizan Mysorewala, Muhammad Majid Gulzar, Sami El-Ferik, Tansu Sila Haque</p>
+        <p class="pub-venue">IEEE Access, vol. 14, pp. 39766–39806</p>
+        <div class="links"><a href="https://doi.org/10.1109/ACCESS.2026.3672605"><svg class="ic"><use href="#i-file"/></svg>Paper</a></div>
+      </div>
     </li>
-    <li>
-      <span class="title">Locomotion in Human Spaces: Perception-Aware Whole-Body Stabilization for HRI</span><br>
-      <b>Md Hafizur Rahman</b>, Muhammad Faizan Mysorewala, Tansu Sila Haque, Sami El-Ferik<br>
-      <i>23rd International Multi-Conference on Systems, Signals and Devices (SSD)</i>, Catania, Italy, 2026.
-      <span class="pills"><a href="https://doi.org/10.1109/SSD69655.2026.11559000">Paper</a></span>
+    <li class="reveal">
+      <div class="pub-year">2026</div>
+      <div>
+        <span class="badge badge-conf">Conference</span>
+        <p class="pub-title">Locomotion in Human Spaces: Perception-Aware Whole-Body Stabilization for HRI</p>
+        <p class="pub-authors"><b>Md Hafizur Rahman</b>, Muhammad Faizan Mysorewala, Tansu Sila Haque, Sami El-Ferik</p>
+        <p class="pub-venue">23rd International Multi-Conference on Systems, Signals and Devices (SSD), Catania, Italy</p>
+        <div class="links"><a href="https://doi.org/10.1109/SSD69655.2026.11559000"><svg class="ic"><use href="#i-file"/></svg>Paper</a></div>
+      </div>
     </li>
-    <li>
-      <span class="title">Long-Horizon System Identification of Industrial Manipulators: A Comparative Study Using Measured-Input Rollouts</span><br>
-      Tansu Sila Haque, <b>Md Hafizur Rahman</b>, Abdul-Wahid A. Saif, Md Shafiullah<br>
-      <i>23rd International Multi-Conference on Systems, Signals and Devices (SSD)</i>, Catania, Italy, 2026.
-      <span class="pills"><a href="https://doi.org/10.1109/SSD69655.2026.11558997">Paper</a> <a href="https://github.com/nayon007/System-Identification-on-Industrial-Manipulators">Code</a></span>
+    <li class="reveal">
+      <div class="pub-year">2026</div>
+      <div>
+        <span class="badge badge-conf">Conference</span>
+        <p class="pub-title">Long-Horizon System Identification of Industrial Manipulators: A Comparative Study Using Measured-Input Rollouts</p>
+        <p class="pub-authors">Tansu Sila Haque, <b>Md Hafizur Rahman</b>, Abdul-Wahid A. Saif, Md Shafiullah</p>
+        <p class="pub-venue">23rd International Multi-Conference on Systems, Signals and Devices (SSD), Catania, Italy</p>
+        <div class="links"><a href="https://doi.org/10.1109/SSD69655.2026.11558997"><svg class="ic"><use href="#i-file"/></svg>Paper</a><a href="https://github.com/nayon007/System-Identification-on-Industrial-Manipulators"><svg class="ic"><use href="#i-github"/></svg>Code</a></div>
+      </div>
     </li>
-    <li>
-      <span class="title">Performance Evaluation of Evolutionary and Swarm Algorithms for UAV Attitude Control</span><br>
-      <b>Md. Hafizur Rahman</b>, Muhammad Majid Gulzar<br>
-      <i>Transportation Research Procedia</i>, vol. 96, pp. 1052–1059, 2026.
-      <span class="pills"><a href="https://doi.org/10.1016/j.trpro.2026.04.090">Paper</a></span>
+    <li class="reveal">
+      <div class="pub-year">2026</div>
+      <div>
+        <span class="badge badge-journal">Journal</span>
+        <p class="pub-title">Performance Evaluation of Evolutionary and Swarm Algorithms for UAV Attitude Control</p>
+        <p class="pub-authors"><b>Md. Hafizur Rahman</b>, Muhammad Majid Gulzar</p>
+        <p class="pub-venue">Transportation Research Procedia, vol. 96, pp. 1052–1059</p>
+        <div class="links"><a href="https://doi.org/10.1016/j.trpro.2026.04.090"><svg class="ic"><use href="#i-file"/></svg>Paper</a></div>
+      </div>
     </li>
-    <li>
-      <span class="title">Trajectory Planning and Tracking Control in Autonomous Driving System: Leveraging Machine Learning and Advanced Control Algorithms</span><br>
-      <b>Md Hafizur Rahman</b>, Muhammad Majid Gulzar, Tansu Sila Haque, Salman Habib, Adnan Shakoor, Ali Faisal Murtaza<br>
-      <i>Engineering Science and Technology, an International Journal</i>, vol. 64, Art. 101950, 2025.
-      <span class="pills"><a href="https://doi.org/10.1016/j.jestch.2025.101950">Paper</a></span>
+    <li class="reveal">
+      <div class="pub-year">2025</div>
+      <div>
+        <span class="badge badge-journal">Journal</span>
+        <p class="pub-title">Trajectory Planning and Tracking Control in Autonomous Driving System: Leveraging Machine Learning and Advanced Control Algorithms</p>
+        <p class="pub-authors"><b>Md Hafizur Rahman</b>, Muhammad Majid Gulzar, Tansu Sila Haque, Salman Habib, Adnan Shakoor, Ali Faisal Murtaza</p>
+        <p class="pub-venue">Engineering Science and Technology, an International Journal, vol. 64, Art. 101950</p>
+        <div class="links"><a href="https://doi.org/10.1016/j.jestch.2025.101950"><svg class="ic"><use href="#i-file"/></svg>Paper</a></div>
+      </div>
     </li>
-    <li>
-      <span class="title">A Review on Driving Control Issues for Smart Electric Vehicles</span><br>
-      Tansu Sila Haque, <b>Md H. Rahman</b>, Md Rabiul Islam, Md Abdur Razzak, et al.<br>
-      <i>IEEE Access</i>, vol. 9, pp. 135440–135472, 2021.
-      <span class="pills"><a href="https://doi.org/10.1109/ACCESS.2021.3116353">Paper</a></span>
+    <li class="reveal">
+      <div class="pub-year">2021</div>
+      <div>
+        <span class="badge badge-journal">Journal</span>
+        <p class="pub-title">A Review on Driving Control Issues for Smart Electric Vehicles</p>
+        <p class="pub-authors">Tansu Sila Haque, <b>Md H. Rahman</b>, Md Rabiul Islam, Md Abdur Razzak, et al.</p>
+        <p class="pub-venue">IEEE Access, vol. 9, pp. 135440–135472</p>
+        <div class="links"><a href="https://doi.org/10.1109/ACCESS.2021.3116353"><svg class="ic"><use href="#i-file"/></svg>Paper</a></div>
+      </div>
     </li>
   </ol>
 </section>
 
-<section>
-  <h2>Experience &amp; education</h2>
-  <dl class="timeline">
-    <dt>2025–2026</dt>
-    <dd><b>Research Assistant</b>, IRC for Smart Mobility &amp; Logistics, KFUPM. Perception and control for Unitree humanoid and quadruped robots.</dd>
-    <dt>2024–2026</dt>
-    <dd><b>M.Sc., Systems &amp; Control Engineering</b>, KFUPM. Thesis: <i>Whole-Body Loco-Manipulation in Quadruped Robots for Human–Robot Object Handover</i>. Teaching assistant for Numerical Analysis and Linear Multivariable Control.</dd>
-    <dt>2023</dt>
-    <dd><b>Assistant Engineer</b>, Bashundhara Group, Dhaka. Led a YOLO–DeepSORT people-counting deployment across 13 entry points.</dd>
-    <dt>2017–2022</dt>
-    <dd><b>B.Sc., Mechatronics Engineering</b>, RUET, Bangladesh. Electrical team, Team Crack Platoon (Bangladesh's first Formula SAE team).</dd>
-  </dl>
+<section class="wrap section two-col" id="experience">
+  <div class="reveal">
+    <h2 class="section-title"><span>04</span>Experience &amp; education</h2>
+    <ol class="timeline">
+      <li>
+        <p class="when">2025–2026</p>
+        <p class="what"><b>Research Assistant</b>, IRC for Smart Mobility &amp; Logistics, KFUPM</p>
+        <p class="detail">Perception and control for Unitree humanoid and quadruped robots.</p>
+      </li>
+      <li>
+        <p class="when">2024–2026</p>
+        <p class="what"><b>M.Sc., Systems &amp; Control Engineering</b>, KFUPM</p>
+        <p class="detail">Thesis: <i>Whole-Body Loco-Manipulation in Quadruped Robots for Human–Robot Object Handover</i>. Teaching assistant for Numerical Analysis and Linear Multivariable Control.</p>
+      </li>
+      <li>
+        <p class="when">2023</p>
+        <p class="what"><b>Assistant Engineer</b>, Bashundhara Group, Dhaka</p>
+        <p class="detail">Led a YOLO–DeepSORT people-counting deployment across 13 entry points.</p>
+      </li>
+      <li>
+        <p class="when">2017–2022</p>
+        <p class="what"><b>B.Sc., Mechatronics Engineering</b>, RUET, Bangladesh</p>
+        <p class="detail">Electrical team, Team Crack Platoon (Bangladesh's first Formula SAE team).</p>
+      </li>
+    </ol>
+  </div>
+  <div class="reveal" id="awards">
+    <h2 class="section-title"><span>05</span>Awards</h2>
+    <ul class="awards">
+      <li><svg class="ic"><use href="#i-award"/></svg><div><p class="when">2025</p><p><b>Best Paper (M.Sc. category)</b>, Student Games, ISA Saudi Automation Conference</p></div></li>
+      <li><svg class="ic"><use href="#i-award"/></svg><div><p class="when">2021</p><p><b>High Publication Award</b>, Department of Mechatronics Engineering, RUET</p></div></li>
+    </ul>
+  </div>
 </section>
-
-<section>
-  <h2>Awards</h2>
-  <ul class="plain">
-    <li>2025 · Best Paper (M.Sc. category), Student Games, ISA Saudi Automation Conference</li>
-    <li>2021 · High Publication Award, Department of Mechatronics Engineering, RUET</li>
-  </ul>
-</section>
-
-<footer>
-  <p>Last updated December 2026.</p>
-</footer>
 
 </main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>Md. Hafizur Rahman · <a href="mailto:hafiznayon337@gmail.com">hafiznayon337@gmail.com</a></p>
+    <p class="muted">Last updated December 2026</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    document.querySelector(".theme-toggle").addEventListener("click", function () {
+      var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", t);
+      localStorage.setItem("theme", t);
+    });
+    var items = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      items.forEach(function (el) { el.classList.add("in"); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
 </body>
 </html>
