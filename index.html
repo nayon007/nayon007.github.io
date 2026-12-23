@@ -35,6 +35,8 @@
   <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
   <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></symbol>
 </svg>
@@ -46,6 +48,7 @@
       <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
       <a class="nav-cv" href="assets/pdf/Md_Hafizur_Rahman_CV.pdf">CV</a>
       <button class="theme-toggle" type="button" aria-label="Switch light or dark theme">
         <svg class="ic ic-sun"><use href="#i-sun"/></svg><svg class="ic ic-moon"><use href="#i-moon"/></svg>
@@ -135,7 +138,8 @@
   <article class="split reveal">
     <div class="split-video">
       <span class="badge-real">Real robot</span>
-      <video src="assets/media/h12_hardware.mp4" poster="assets/media/h12_hardware_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Unitree H1-2 humanoid standing and walking forward, sideways and backward in a safety gantry"></video>
+      <div class="hud" aria-hidden="true"><span class="hud-dot"></span>CMD&nbsp;<b id="hud-cmd">stand</b></div>
+      <video id="h12" src="assets/media/h12_hardware.mp4" poster="assets/media/h12_hardware_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Unitree H1-2 humanoid standing and walking forward, sideways and backward in a safety gantry"></video>
     </div>
     <div class="featured-body">
       <p class="kicker">Simulation to hardware</p>
@@ -148,6 +152,13 @@
       <p>
         The video shows hardware trials in a safety gantry: standing, then walking forward, sideways and backward.
       </p>
+      <div class="remote" role="group" aria-label="Jump to a part of the H1-2 video">
+        <span class="remote-label">Drive the robot</span>
+        <button type="button" data-t="0" data-cmd="stand"><span aria-hidden="true">&#9632;</span> Stand</button>
+        <button type="button" data-t="8" data-cmd="walk_forward"><span aria-hidden="true">&#8593;</span> Forward</button>
+        <button type="button" data-t="18" data-cmd="walk_sideways"><span aria-hidden="true">&#8596;</span> Sideways</button>
+        <button type="button" data-t="27" data-cmd="walk_backward"><span aria-hidden="true">&#8595;</span> Backward</button>
+      </div>
       <ul class="tags"><li>PPO</li><li>Isaac Lab</li><li>MuJoCo</li><li>Sim-to-real</li><li>Real hardware</li></ul>
       <div class="links"><a href="https://github.com/nayon007/h1-2-safe-walking-sim2real"><svg class="ic"><use href="#i-link"/></svg>Project page</a></div>
     </div>
@@ -334,6 +345,52 @@
   </div>
 </section>
 
+<section class="wrap section reveal" id="skills">
+  <h2 class="section-title"><span>06</span>Skill tree</h2>
+  <div class="skilltree">
+    <div class="level">
+      <div>
+        <p class="level-now">Level: M.Sc. <span class="muted">complete</span></p>
+        <p class="level-next">Next level: <b>Ph.D.</b> <span class="muted">· needs an advisor and a lab</span></p>
+      </div>
+      <div class="xp" role="img" aria-label="Progress to next level: 80 percent">
+        <div class="xp-bar"><span></span></div>
+        <p class="xp-label">XP 8,000 / 10,000</p>
+      </div>
+    </div>
+
+    <div class="nodes">
+      <div class="node-group">
+        <h3>Unlocked</h3>
+        <ul class="node-list">
+          <li class="node on"><svg class="ic"><use href="#i-check"/></svg>Model predictive control</li>
+          <li class="node on"><svg class="ic"><use href="#i-check"/></svg>Whole-body control</li>
+          <li class="node on"><svg class="ic"><use href="#i-check"/></svg>Admittance &amp; impedance control</li>
+          <li class="node on"><svg class="ic"><use href="#i-check"/></svg>RL with PPO in Isaac Lab</li>
+          <li class="node on"><svg class="ic"><use href="#i-check"/></svg>Sim-to-real on Unitree hardware</li>
+          <li class="node on"><svg class="ic"><use href="#i-check"/></svg>ROS 2 · Gazebo · MuJoCo</li>
+          <li class="node on"><svg class="ic"><use href="#i-check"/></svg>Making robots hand things over politely</li>
+        </ul>
+      </div>
+      <div class="node-group">
+        <h3>Locked</h3>
+        <ul class="node-list">
+          <li><button type="button" class="node off"><svg class="ic"><use href="#i-lock"/></svg>Dexterous loco-manipulation in the wild</button></li>
+          <li><button type="button" class="node off"><svg class="ic"><use href="#i-lock"/></svg>Robot foundation models on real hardware</button></li>
+          <li><button type="button" class="node off"><svg class="ic"><use href="#i-lock"/></svg>Humanoid carries coffee without spilling</button></li>
+          <li><button type="button" class="node off"><svg class="ic"><use href="#i-lock"/></svg>Your lab's next open problem</button></li>
+        </ul>
+        <p class="lock-msg" id="lock-msg" aria-live="polite">Click a locked skill to see what it needs.</p>
+      </div>
+    </div>
+
+    <div class="unlock">
+      <p>The locked skills need a Ph.D. position starting Fall 2027.</p>
+      <a class="btn btn-primary" href="mailto:hafiznayon337@gmail.com?subject=Unlocking%20skills%3A%20Ph.D.%20position%20(Fall%202027)"><svg class="ic"><use href="#i-lock"/></svg>Unlock with a Ph.D. offer</a>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer class="footer">
@@ -351,6 +408,42 @@
       root.setAttribute("data-theme", t);
       localStorage.setItem("theme", t);
     });
+    // H1-2 "remote control": jump to each part of the clip and show the current command
+    var vid = document.getElementById("h12"), cmd = document.getElementById("hud-cmd");
+    var btns = Array.prototype.slice.call(document.querySelectorAll(".remote button"));
+    if (vid) {
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          vid.currentTime = parseFloat(b.dataset.t);
+          var p = vid.play(); if (p && p.catch) p.catch(function () {});
+        });
+      });
+      vid.addEventListener("timeupdate", function () {
+        var cur = btns[0];
+        btns.forEach(function (b) { if (vid.currentTime >= parseFloat(b.dataset.t)) cur = b; });
+        btns.forEach(function (b) { b.classList.toggle("active", b === cur); });
+        if (cmd.textContent !== cur.dataset.cmd) cmd.textContent = cur.dataset.cmd;
+      });
+    }
+
+    // Skill tree: locked nodes
+    var msg = document.getElementById("lock-msg"), tries = 0;
+    var lines = [
+      "Locked. Requires: a Ph.D. position (Fall 2027).",
+      "Still locked. An advisor's signature is required.",
+      "Persistence noted. That is a research skill too.",
+      "Locked. The email button below is the key."
+    ];
+    document.querySelectorAll(".node.off").forEach(function (n) {
+      n.addEventListener("click", function () {
+        n.classList.remove("shake"); void n.offsetWidth; n.classList.add("shake");
+        msg.textContent = lines[Math.min(tries++, lines.length - 1)];
+      });
+    });
+
+    console.log("%cHi there, fellow inspector of source code.", "font-weight:bold;font-size:14px");
+    console.log("Looking for a Ph.D. student in robot manipulation, legged robots or robot learning? hafiznayon337@gmail.com");
+
     var items = document.querySelectorAll(".reveal");
     if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
       items.forEach(function (el) { el.classList.add("in"); });
