@@ -94,7 +94,7 @@
       <li><strong>6</strong><span>publications</span></li>
       <li><strong>4</strong><span>as first author</span></li>
       <li><strong>Best Paper</strong><span>ISA Saudi Automation 2025</span></li>
-      <li><strong>Go2 · B2 · H1&#8209;2 · FR3</strong><span>robots I have worked with</span></li>
+      <li><strong>5 robots</strong><span>Go2 · B2 · H1&#8209;2 · FR3 · Bunker</span></li>
     </ul>
   </div>
 </header>
@@ -161,6 +161,30 @@
       </div>
       <ul class="tags"><li>PPO</li><li>Isaac Lab</li><li>MuJoCo</li><li>Sim-to-real</li><li>Real hardware</li></ul>
       <div class="links"><a href="https://github.com/nayon007/h1-2-safe-walking-sim2real"><svg class="ic"><use href="#i-link"/></svg>Project page</a></div>
+    </div>
+  </article>
+
+  <article class="featured bunker reveal">
+    <div class="bunker-media">
+      <video id="bunker-vid" src="assets/media/bunker_arm.mp4" poster="assets/media/bunker_arm_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Real AUBO i5 arm on a Bunker Pro tracked base, next to the same motion in RViz"></video>
+      <div class="vtabs" role="tablist" aria-label="Choose a Bunker video">
+        <button type="button" role="tab" aria-selected="true" class="active" data-src="assets/media/bunker_arm.mp4" data-cap="Real arm (left) and RViz (right): MoveIt Plan &amp; Execute, same move at the same moment.">Arm</button>
+        <button type="button" role="tab" aria-selected="false" data-src="assets/media/bunker_base.mp4" data-cap="2D Goal Pose in RViz drives the real tracked base 0.55 m (left); a separate 0.31 m drive in RViz (right).">Base</button>
+        <button type="button" role="tab" aria-selected="false" data-src="assets/media/bunker_sim.mp4" data-cap="Simulation: one whole-body plan moves the base and folds the arm, then returns.">Whole body</button>
+      </div>
+      <p class="vcap" id="bunker-cap">Real arm (left) and RViz (right): MoveIt Plan &amp; Execute, same move at the same moment.</p>
+    </div>
+    <div class="featured-body">
+      <p class="kicker">Mobile manipulator · real hardware</p>
+      <h3>Whole-body MoveIt 2 and a robot GUI for a tracked mobile manipulator</h3>
+      <p>
+        MoveIt 2 for the whole robot: an AgileX Bunker Pro tracked base with an AUBO i5 arm, a gripper, two RealSense
+        cameras and a 16-beam lidar. One launch file opens an RViz robot GUI to plan and move the arm, drive the base,
+        and watch both cameras, the lidar and the live joint angles and torques. The same files run in simulation and
+        on the real robot.
+      </p>
+      <ul class="tags"><li>MoveIt 2</li><li>ROS 2 Humble</li><li>ros2_control</li><li>URDF</li><li>RViz</li><li>Real hardware</li></ul>
+      <div class="links"><a href="https://github.com/nayon007/Bunker-AUBO-i5-URDF/tree/moveit"><svg class="ic"><use href="#i-github"/></svg>Code</a></div>
     </div>
   </article>
 
@@ -315,6 +339,11 @@
     <h2 class="section-title"><span>04</span>Experience &amp; education</h2>
     <ol class="timeline">
       <li>
+        <p class="when">2025–2026</p>
+        <p class="what"><b>Technical Assistant</b>, IRC for Smart Mobility &amp; Logistics, KFUPM</p>
+        <p class="detail">Robot integration and control for Unitree humanoid and quadruped robots and a tracked mobile manipulator.</p>
+      </li>
+      <li>
         <p class="when">2024–2026</p>
         <p class="what"><b>M.Sc., Systems &amp; Control Engineering</b>, KFUPM</p>
         <p class="detail">Thesis: <i>Whole-Body Loco-Manipulation in Quadruped Robots for Human–Robot Object Handover</i>. Teaching assistant for Numerical Analysis and Linear Multivariable Control.</p>
@@ -427,6 +456,18 @@
         if (cmd.textContent !== cur.dataset.cmd) cmd.textContent = cur.dataset.cmd;
       });
     }
+
+    // Bunker video tabs
+    var bv = document.getElementById("bunker-vid"), bcap = document.getElementById("bunker-cap");
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(".vtabs button"));
+    tabs.forEach(function (t) {
+      t.addEventListener("click", function () {
+        tabs.forEach(function (o) { o.classList.toggle("active", o === t); o.setAttribute("aria-selected", o === t); });
+        bv.removeAttribute("poster");
+        bv.src = t.dataset.src; bcap.innerHTML = t.dataset.cap;
+        var p = bv.play(); if (p && p.catch) p.catch(function () {});
+      });
+    });
 
     // Skill tree: locked nodes
     var msg = document.getElementById("lock-msg"), tries = 0;

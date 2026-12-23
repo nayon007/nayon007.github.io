@@ -206,6 +206,19 @@ section[id], header[id] { scroll-margin-top: 80px; }
 .split .featured-body { align-self: center; }
 .split .featured-body p { color: var(--muted); }
 
+/* Bunker card: landscape video with tabs */
+.bunker { grid-template-columns: 1.35fr 1fr; }
+.bunker-media { position: relative; background: #05070b; display: flex; flex-direction: column; }
+.bunker-media video { display: block; width: 100%; aspect-ratio: 1230 / 720; object-fit: contain; background: #05070b; }
+.vtabs { display: flex; gap: 6px; padding: 10px 12px 0; }
+.vtabs button {
+  font: 600 0.84rem "Inter", sans-serif; cursor: pointer; color: #93a0b5;
+  background: transparent; border: 1px solid #222d40; padding: 6px 12px; border-radius: 9px;
+}
+.vtabs button:hover { color: #e6eaf2; border-color: #22d3ee; }
+.vtabs button.active { color: #04140d; background: #34d399; border-color: #34d399; }
+.vcap { color: #93a0b5; font-size: 0.85rem; padding: 8px 14px 12px; margin: 0; }
+
 /* Project cards */
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .card, .fsae {
